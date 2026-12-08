@@ -1,0 +1,5 @@
+- direction: ROS_TO_GZ
+  gz_topic_name: /cmd_vel
+  gz_type_name: gz.msgs.Twist
+  ros_topic_name: /nav_cmd_vel
+  ros_type_name: geometry_msgs/msg/TwistStamped
