@@ -2,6 +2,8 @@
 
 Open a terminal with Ctrl+Alt+T on Ubuntu 26.04 with ROS 2 Lyrical installed. Clone the package and build it in your workspace.
 
+![The course Cybertruck on Mars in Gazebo Jetty.](images/mars.png)
+
 ```bash
 source /opt/ros/lyrical/setup.bash
 mkdir -p ~/ros2_ws/src
