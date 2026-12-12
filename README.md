@@ -52,6 +52,8 @@ Prepare the terrain once as described above. Open each new terminal with Ctrl+Al
    ros2 launch cybertruck_jetty mapping.launch.py database:="$HOME/.ros/cybertruck/mars-01.db"
    ```
 
+   The launch starts the EKF automatically on both robot_localization 3.10 and 3.11. If the map stays empty, check `ros2 topic info /odom` in a new terminal. Expect one publisher. With 3.11, `ros2 lifecycle get /ekf_filter_node` should report `active`.
+
 3. In a third terminal, start the keyboard controller. Select that terminal, drive forward until you have seen the rocks ahead, then back up along the same route. Press **k** to stop and **Ctrl+C** to release keyboard control. About six metres forward and three metres back gives enough mapped space for a short navigation goal.
 
    ```bash

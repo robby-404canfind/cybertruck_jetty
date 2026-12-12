@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <package format="3">
   <name>cybertruck_jetty</name>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
   <description>Four-wheel differential-drive Cybertruck for the Gazebo Sim course.</description>
   <maintainer email="noreply@users.noreply.github.com">Course maintainers</maintainer>
   <license>MIT</license>
